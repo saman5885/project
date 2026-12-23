@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #05080f;
+  --color-panel: #0a1220;
+  --color-panel2: #0d1830;
+  --color-line: #1b2a44;
+  --color-up: #16c784;
+  --color-down: #ea3943;
+  --color-gold: #f5b83d;
+  --color-accent: #4f8ff7;
+  --font-sans: "Inter", ui-sans-system, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+html, body { background: #05080f; color: #e6edf7; }
+body { font-family: var(--font-sans); }
+
+/* scrollbars */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: #223456; border-radius: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+
+.card {
+  background: linear-gradient(160deg, #0c1526 0%, #08101d 100%);
+  border: 1px solid #1b2a44;
+  border-radius: 14px;
+}
+.chip { border: 1px solid #1b2a44; background: #0d1830; border-radius: 999px; }
+.input {
+  width: 100%; background: #08101d; border: 1px solid #223456; border-radius: 10px;
+  padding: 10px 12px; color: #e6edf7; outline: none; font-size: 14px;
+}
+.input:focus { border-color: #4f8ff7; box-shadow: 0 0 0 3px rgba(79,143,247,.15); }
+.btn { border-radius: 10px; padding: 10px 16px; font-weight: 600; font-size: 14px; transition: all .15s; cursor: pointer; }
+.btn-primary { background: linear-gradient(90deg, #2563eb, #4f8ff7); color: #fff; }
+.btn-primary:hover { filter: brightness(1.15); }
+.btn-ghost { border: 1px solid #223456; background: #0d1830; color: #dbe6f5; }
+.btn-ghost:hover { border-color: #4f8ff7; color: #fff; }
+.label { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: #8ba3c7; font-weight: 600; }
+
+@keyframes pulse-dot { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
+.live-dot { animation: pulse-dot 1.6s infinite; }
+
+@keyframes fadeUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+.fade-up { animation: fadeUp .35s ease both; }
+
+.tabular { font-variant-numeric: tabular-nums; }
